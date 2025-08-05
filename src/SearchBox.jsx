@@ -2,6 +2,7 @@
 import TextField from '@mui/material/TextField';
 import Button from '@mui/material/Button';
 import { useState } from 'react';
+import './SearchBox.css'
 
 
 
@@ -50,8 +51,11 @@ export default function SearchBox({UpdateInfo}){
             }
      
     return(
-        <>
-        <h3>Search box</h3>
+        <div className='searchbox'>
+        <h1>Weather App By farid-dev  </h1>
+        <h4>Search Weather By City Name </h4>
+        <h3 >Search box</h3>
+
         <form onSubmit={handlesubmit}>
          <TextField 
          value={city}
@@ -59,16 +63,16 @@ export default function SearchBox({UpdateInfo}){
          id="city" 
          label="city name" 
          variant="outlined" required/>
-         <br></br><hr></hr>
+       
             <Button 
                variant="contained"
                type="submit"
                
                >Search</Button>
-
+  <br></br><hr></hr>
                
         </form>
-        </>
+        </div>
     ) 
 
 

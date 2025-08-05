@@ -23,8 +23,6 @@ export default function WeatherApp()
 
       return(
               <>
-              <h1>Weather App By Abdul  </h1>
-              <h4>Search Weather By City Name </h4>
               <SearchBox UpdateInfo={UpdateInfo}/>
               <InfoBox info={weatherInfo}/>
               </>
